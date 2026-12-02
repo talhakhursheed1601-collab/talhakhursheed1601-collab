@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi there 👋, I'm Talha Khursheed
 
-<!--
-**talhakhursheed1601-collab/talhakhursheed1601-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **BSSE (Software Engineering) student** — 7th semester at **NUML, Rawalpindi, Pakistan**
+💻 Aspiring software developer, learning by building real projects
+📍 Rawalpindi, Pakistan
 
-Here are some ideas to get you started:
+## About Me
+I am a software engineering student who believes the best way to learn development is by building. I am currently strengthening my practical skills through coursework projects and hands-on project work, including planning and managing a complete software project in Jira.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+- 🧮 **[Merit Calculator](https://github.com/talhakhursheed1601-collab/merit-calculator)** — a web-based merit calculator built with HTML
+- 🏠 **[ApexTech Real Estate](https://github.com/talhakhursheed1601-collab/apextech_real_estate)** — a real estate website built with PHP
+- 🚗 **CampusRide** — a campus ride-sharing mobile app project: a complete project management plan (WBS, schedule, cost baseline) with a full Jira setup — 5 Epics, 22 Stories and 50 Sub-tasks on a project Timeline
+
+## What I'm Learning
+- Web development (HTML, PHP and more)
+- Software project management with Jira
+- Turning ideas into working projects, step by step
+
+## Get in Touch
+- 💬 Reach me through GitHub — I am always open to learning opportunities and project collaboration
