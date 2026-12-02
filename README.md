@@ -1,11 +1,16 @@
 # Hi there 👋, I'm Talha Khursheed
 
 🎓 **BSSE (Software Engineering) student** — 7th semester at **NUML, Rawalpindi, Pakistan**
-💻 Aspiring software developer, learning by building real projects
+💻 Website Developer — WordPress & custom code | CV & Resume Writer
 📍 Rawalpindi, Pakistan
 
 ## About Me
 I am a software engineering student who believes the best way to learn development is by building. I am currently strengthening my practical skills through coursework projects and hands-on project work, including planning and managing a complete software project in Jira.
+
+## Services I Offer
+- 🌐 **Website Development** — business websites, portfolios and online shops with WordPress or custom code (HTML, CSS, JavaScript, React, PHP)
+- 📄 **CV & Resume Writing** — professional ATS-friendly CVs, resumes and cover letters
+- 👉 **Hire me on Fiverr:** https://www.fiverr.com/talhakhurshed16
 
 ## Featured Projects
 - 🧮 **[Merit Calculator](https://github.com/talhakhursheed1601-collab/merit-calculator)** — a web-based merit calculator built with HTML
@@ -19,3 +24,4 @@ I am a software engineering student who believes the best way to learn developme
 
 ## Get in Touch
 - 💬 Reach me through GitHub — I am always open to learning opportunities and project collaboration
+- 💼 Fiverr: https://www.fiverr.com/talhakhurshed16
